@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>  
+<style-scheme id="github-dark" _name="GitHub Dark" version="1.0">
+  <author>GitHub-like (GtkSourceView 4)</author>
+  <_description>GitHub Dark Default-like scheme for GtkSourceView</_description>
+
+  <!-- Palette -->
+  <color name="bg"        value="#0d1117"/>
+  <color name="bg2"       value="#161b22"/>
+  <color name="fg"        value="#c9d1d9"/>
+  <color name="muted"     value="#8b949e"/>
+
+  <color name="red"       value="#ff7b72"/>
+  <color name="orange"    value="#ffa657"/>
+  <color name="yellow"    value="#e3b341"/>
+  <color name="green"     value="#7ee787"/>
+  <color name="blue"      value="#79c0ff"/>
+  <color name="purple"    value="#d2a8ff"/>
+  <color name="cyan"      value="#a5d6ff"/>
+
+  <color name="white"     value="#f0f6fc"/>
+  <color name="selection" value="#1f6feb"/>
+  <color name="error"     value="#f85149"/>
+
+  <!-- Base / UI -->
+  <style name="text"                foreground="fg" background="bg"/>
+  <style name="cursor"              foreground="white"/>
+  <style name="selection"           background="selection"/>
+  <style name="current-line"        background="bg2"/>
+  <style name="line-numbers"        foreground="muted" background="bg"/>
+  <style name="current-line-number" foreground="fg" background="bg2"/>
+  <style name="bracket-match"       foreground="white" background="selection" bold="true"/>
+  <style name="bracket-mismatch"    foreground="white" background="error"/>
+  <style name="search-match"        foreground="bg" background="yellow"/>
+  <style name="draw-spaces"         foreground="muted"/>
+
+  <!-- Generic (def:*) — très important -->
+  <style name="def:comment"             foreground="muted" italic="true"/>
+  <style name="def:shebang"             foreground="muted" italic="true"/>
+  <style name="def:doc-comment"         foreground="muted" italic="true"/>
+  <style name="def:doc-comment-element" foreground="muted" bold="true"/>
+
+  <style name="def:keyword"          foreground="red"/>
+  <style name="def:statement"        foreground="red"/>
+  <style name="def:operator"         foreground="red"/>
+
+  <!-- Types: bleu (GitHub-like) -->
+  <style name="def:type"             foreground="blue"/>
+
+  <!-- Fonction/builtin: violet (si la grammaire les expose) -->
+  <style name="def:function"         foreground="purple"/>
+  <style name="def:builtin"          foreground="purple"/>
+
+  <style name="def:string"           foreground="cyan"/>
+  <style name="def:character"        foreground="cyan"/>
+  <style name="def:special-char"     foreground="blue"/>
+
+  <style name="def:number"           foreground="blue"/>
+  <style name="def:floating-point"   foreground="blue"/>
+  <style name="def:constant"         foreground="blue"/>
+  <style name="def:special-constant" foreground="blue"/>
+  <style name="def:boolean"          foreground="blue"/>
+
+  <style name="def:identifier"       foreground="fg"/>
+  <style name="def:variable"         foreground="fg"/>
+
+  <style name="def:preprocessor"     foreground="red"/>
+  <style name="def:include"          foreground="green"/>
+
+  <style name="def:error"            foreground="error" underline="true"/>
+  <style name="def:warning"          foreground="yellow"/>
+  <style name="def:note"             foreground="green" bold="true"/>
+
+  <!-- C (c:*) — on couvre un max de tokens possibles -->
+  <style name="c:comment"            foreground="muted" italic="true"/>
+  <style name="c:keyword"            foreground="red"/>
+  <style name="c:statement"          foreground="red"/>
+  <style name="c:operator"           foreground="red"/>
+  <style name="c:storage-class"      foreground="red"/>
+
+  <style name="c:type"               foreground="blue"/>
+  <style name="c:type-keyword"       foreground="blue"/>
+
+  <style name="c:string"             foreground="cyan"/>
+  <style name="c:char"               foreground="cyan"/>
+  <style name="c:character"          foreground="cyan"/>
+  <style name="c:escaped-character"  foreground="blue"/>
+
+  <style name="c:number"             foreground="blue"/>
+  <style name="c:decimal"            foreground="blue"/>
+  <style name="c:octal"              foreground="blue"/>
+  <style name="c:hexadecimal"        foreground="blue"/>
+  <style name="c:floating-point"     foreground="blue"/>
+  <style name="c:boolean"            foreground="blue"/>
+
+  <style name="c:preprocessor"       foreground="red"/>
+  <style name="c:macro-name"         foreground="green"/>
+  <style name="c:included-file"      foreground="cyan"/>
+  <style name="c:common-defines"     foreground="blue" bold="true"/>
+
+  <style name="c:identifier"         foreground="fg"/>
+
+  <!-- Si un jour tu réactives le token custom -->
+  <style name="function-call"        foreground="purple"/>
+  <style name="c:function-call"      foreground="purple"/>
+
+  <!-- Diff -->
+  <style name="diff:added-line"      foreground="green"/>
+  <style name="diff:removed-line"    foreground="red"/>
+  <style name="diff:changed-line"    foreground="yellow"/>
+  <style name="diff:location"        foreground="blue"/>
+</style-scheme>
